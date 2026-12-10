@@ -1,4 +1,3 @@
-import { StringEnum } from '@earendil-works/pi-ai';
 import type {
   AgentToolResult,
   ExtensionAPI,
@@ -34,7 +33,7 @@ interface TodoDetails {
 }
 
 const TodoParams = Type.Object({
-  action: StringEnum(['list', 'add', 'toggle', 'clear'] as const),
+  action: Type.Enum(['list', 'add', 'toggle', 'clear']),
   text: Type.Optional(Type.String({ description: 'Todo text (for add)' })),
   id: Type.Optional(Type.Number({ description: 'Todo ID (for toggle)' })),
 });

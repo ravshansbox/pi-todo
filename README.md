@@ -24,8 +24,8 @@ State lives in tool-result details, so branching keeps the list correct.
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
